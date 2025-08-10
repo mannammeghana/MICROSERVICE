@@ -1,0 +1,11 @@
+package com.example.booking_service.repository;
+
+import com.example.booking_service.model.Booking;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface BookingRepositpry extends JpaRepository<Booking, Long> {
+}
+
+
+
+

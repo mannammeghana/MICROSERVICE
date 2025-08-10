@@ -1,0 +1,40 @@
+spring.application.name=customer-service
+ 
+server.port=2222
+#properties - eureka-client
+eureka.client.register-with-eureka=true
+eureka.client.fetch-registry=true		
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka/
+eureka.instance.hostname=localhost
+
+# =============== PostgreSQL Configuration ===============
+
+# JDBC URL: Format → jdbc:postgresql://<host>:<port>/<database_name>
+spring.datasource.url=jdbc:postgresql://localhost:5432/productdb?createDatabaseIfNotExist=true
+
+# Database credentials
+spring.datasource.username=postgres
+spring.datasource.password=root
+
+# Driver (optional in newer versions, but good to include)
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# =============== JPA & Hibernate Configuration ===============
+
+# Auto schema generation (create, update, validate, none)
+spring.jpa.hibernate.ddl-auto=update
+
+# SQL dialect for PostgreSQL
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+
+# Show SQL queries in console (optional)
+spring.jpa.show-sql=true
+
+# Format SQL queries in logs (optional)
+spring.jpa.properties.hibernate.format_sql=true
+
+# =============== Application Info (Optional) ===============
+
+# App name
+
+	
